@@ -19,11 +19,11 @@ const projects = [
       "Construction supervision & quality assurance",
     ],
     image:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuB0lSO5Fn2eQHjxBErq8mudET5ceSsJl2qZQXQon_esHNciro--jDyBHdDi1XU_bbtR8i5UrvntyqB64sYitOJvqUE4ZDPiBn4Bkqy0UErO5Ff9_yvSEkGOekp6IBdR-0bMxgOiQcDuO0btnWkdeo0ISH-5aWYMENXL_qgteXY5ftCJMfJl5ZDQ6L0L8O50V7Fd8e4hzd5YBa8t35VsNKKI9rWfc2IgEYvXUtckZdBED9IYi3pMYoNlPA",
+      "/images/IMG_8284.JPG",
     gallery: [
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuB0lSO5Fn2eQHjxBErq8mudET5ceSsJl2qZQXQon_esHNciro--jDyBHdDi1XU_bbtR8i5UrvntyqB64sYitOJvqUE4ZDPiBn4Bkqy0UErO5Ff9_yvSEkGOekp6IBdR-0bMxgOiQcDuO0btnWkdeo0ISH-5aWYMENXL_qgteXY5ftCJMfJl5ZDQ6L0L8O50V7Fd8e4hzd5YBa8t35VsNKKI9rWfc2IgEYvXUtckZdBED9IYi3pMYoNlPA",
-      "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1600&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=1600&auto=format&fit=crop",
+      "/images/IMG_8284.JPG",
+      "/images/IMG_8263.JPG",
+      "/images/IMG_8266.JPG",
     ],
   },
 
@@ -47,11 +47,11 @@ const projects = [
       "Performance monitoring & commissioning",
     ],
     image:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuBmly5YUO7SPJpt8UpTVefevIcStjGFLgMNgpb9FlESU9ZUUzNPvg56VNUI6RP6X_3UqG34WXks7NqUhLe3djIiQpeyWpnmOlJl1F-rErHo_yKtEeOP-glfYDAk7KjJZ5XFNh-dp-67OC98Fgrk3lefee246RFK8mNRb4ytPSjiAqxe4LwBiUHDw_YGQ758mVg_3xxtGI2-wt5B0-283Rh9UYS7khliIcGtS9XMKNgK9rtqsfDm4_EB-w",
+      "/images/IMG_8267.JPG",
     gallery: [
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuBmly5YUO7SPJpt8UpTVefevIcStjGFLgMNgpb9FlESU9ZUUzNPvg56VNUI6RP6X_3UqG34WXks7NqUhLe3djIiQpeyWpnmOlJl1F-rErHo_yKtEeOP-glfYDAk7KjJZ5XFNh-dp-67OC98Fgrk3lefee246RFK8mNRb4ytPSjiAqxe4LwBiUHDw_YGQ758mVg_3xxtGI2-wt5B0-283Rh9UYS7khliIcGtS9XMKNgK9rtqsfDm4_EB-w",
-      "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8267.JPG",
+      "/images/IMG_8272.JPG",
+      "/images/IMG_8275.JPG",
     ],
   },
 
@@ -75,11 +75,11 @@ const projects = [
       "System integration & full commissioning",
     ],
     image:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuAN6rmubtuYk4FiUMAbJQ-ddzi275FbtsT54-gPKebEJf2iyOV11I1lrvp8CLizQ06lXhRPFJPh07Xi5QI7a5Ld-HHvClnWFF9equ1TZL4WYwza9m5EjkovcC-r_MAu2jG5deevwzPT-DXl5w89Ew_M06rMcqRLsaisjTrKkFtYb0bGGRDG1pHkEKk6N_bosL8UAj4cxggz_nM3mp9tDWYSMBzgZptinA-EryFfDYiD2J7fMetNxDL2WQ",
+      "/images/IMG_8276.JPG",
     gallery: [
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuAN6rmubtuYk4FiUMAbJQ-ddzi275FbtsT54-gPKebEJf2iyOV11I1lrvp8CLizQ06lXhRPFJPh07Xi5QI7a5Ld-HHvClnWFF9equ1TZL4WYwza9m5EjkovcC-r_MAu2jG5deevwzPT-DXl5w89Ew_M06rMcqRLsaisjTrKkFtYb0bGGRDG1pHkEKk6N_bosL8UAj4cxggz_nM3mp9tDWYSMBzgZptinA-EryFfDYiD2J7fMetNxDL2WQ",
-      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1565600220751-7e7e4d0d6d8d?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8276.JPG",
+      "/images/IMG_8278.JPG",
+      "/images/IMG_8283.JPG",
     ],
   },
 
@@ -103,13 +103,13 @@ const projects = [
       "Safety inspections & testing",
     ],
     image:
-      "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8262.JPG",
     gallery: [
-      "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1565600220751-7e7e4d0d6d8d?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8262.JPG",
+      "/images/IMG_8285.JPG",
+      "/images/IMG_8286.JPG",
     ],
-  },
+  }, 
 
   {
     slug: "ngurdoto-villas",
@@ -131,11 +131,10 @@ const projects = [
       "Electrical safety certification",
     ],
     image:
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8288.JPG",
     gallery: [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
+      "/images/IMG_8288.JPG",
+      "/images/IMG_8283.JPG",
     ],
   },
 
@@ -159,11 +158,10 @@ const projects = [
       "Ongoing maintenance support",
     ],
     image:
-      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8273.JPG",
     gallery: [
-      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8273.JPG",
+      "/images/IMG_8285.JPG",
     ],
   },
 
@@ -187,11 +185,10 @@ const projects = [
       "Safety & compliance checks",
     ],
     image:
-      "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8265.JPG",
     gallery: [
-      "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8265.JPG",
+      "/images/IMG_8286.JPG",
     ],
   },
 
@@ -215,11 +212,10 @@ const projects = [
       "Security system integration",
     ],
     image:
-      "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8282.JPG",
     gallery: [
-      "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8282.JPG",
+      "/images/IMG_8263.JPG",
     ],
   },
 
@@ -243,11 +239,10 @@ const projects = [
       "System safety & compliance",
     ],
     image:
-      "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8277.JPG",
     gallery: [
-      "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8277.JPG",
+      "/images/IMG_8266.JPG",
     ],
   },
 
@@ -271,11 +266,10 @@ const projects = [
       "Performance monitoring & support",
     ],
     image:
-      "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8268.JPG",
     gallery: [
-      "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8268.JPG",
+      "/images/IMG_8272.JPG",
     ],
   },
 
@@ -299,11 +293,10 @@ const projects = [
       "System upgrades & optimization",
     ],
     image:
-      "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8274.JPG",
     gallery: [
-      "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1600&q=80",
-      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1600&q=80",
+      "/images/IMG_8274.JPG",
+      "/images/IMG_8275.JPG",
     ],
   },
 ];

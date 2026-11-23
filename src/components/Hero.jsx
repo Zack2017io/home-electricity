@@ -7,8 +7,6 @@ const SLIDES = [
     body: "Delivering complex structural and electrical engineering solutions with unmatched precision and industrial reliability since 1994.",
     image:
       "https://lh3.googleusercontent.com/aida-public/AB6AXuB5jyTrpSOGYKEV31EQVJyO7lJKYQckYZnSA8gGQawQnAQGOUveMZ2M56lusp9YqNZ2-prpNb4HVxkPZ2_IQH2tv5so-3ldxdP9YahUSUF-BqnvV0HHO4pH3ZiRrLIAQQ3gJMwnbyU6HuylfcbofsPn8XyAfGdjGZgx97lA2wLDbFAollvfA34_jYH_tT097qSuJJslnQyDQNayRz1erBvFEkWWS42cUpGBOoAiMKYSm3aFB4TjcQqLFw",
-    ctaLabel: "Explore Services",
-    ctaHref: "#services",
   },
   {
     eyebrow: "Vertical Transport Division",
@@ -16,8 +14,6 @@ const SLIDES = [
     body: "A strong technical team of highly qualified engineers and technicians, dedicated to elevator installation and maintenance.",
     image:
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2400&auto=format&fit=crop",
-    ctaLabel: "View Elevator Systems",
-    ctaHref: "#elevators",
   },
   {
     eyebrow: "Precast Concrete Division",
@@ -25,8 +21,6 @@ const SLIDES = [
     body: "Durable, efficient concrete manufacturing with a focus on long-term environmental responsibility and performance.",
     image:
       "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2400&auto=format&fit=crop",
-    ctaLabel: "See Our Concrete Works",
-    ctaHref: "#concrete",
   },
   {
     eyebrow: "Real Estate Division",
@@ -34,8 +28,6 @@ const SLIDES = [
     body: "Superior real estate and contracting services delivering efficiency, effectiveness, and lasting value for money.",
     image:
       "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2400&auto=format&fit=crop",
-    ctaLabel: "View Our Properties",
-    ctaHref: "#properties",
   },
 ];
 
@@ -56,7 +48,7 @@ function Hero() {
 
   return (
     <section
-      className="relative h-screen w-full overflow-hidden bg-[#00293d]"
+      className="relative grid min-h-screen w-full overflow-hidden bg-[#00293d]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
@@ -64,8 +56,8 @@ function Hero() {
       {SLIDES.map((slide, i) => (
         <div
           key={slide.heading.join(" ")}
-          className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-            i === active ? "opacity-100 z-10" : "opacity-0 z-0"
+          className={`relative col-start-1 row-start-1 transition-opacity duration-1000 ease-in-out ${
+            i === active ? "z-10 opacity-100" : "pointer-events-none z-0 opacity-0"
           }`}
           aria-hidden={i !== active}
         >
@@ -77,7 +69,7 @@ function Hero() {
           />
           <div className="absolute inset-0 bg-linear-to-r from-[#00293d]/90 via-[#00293d]/40 to-transparent" />
 
-          <div className="relative h-full flex items-center px-8 max-w-7xl mx-auto">
+          <div className="relative mx-auto flex min-h-screen w-full max-w-7xl items-center px-6 py-28 pt-32 sm:px-8 lg:px-10 lg:pt-36">
             <div className="max-w-2xl text-white">
               <span
                 className={`inline-block text-[#F2994A] uppercase tracking-widest text-sm font-bold transition-all duration-700 delay-150 ${
@@ -88,7 +80,7 @@ function Hero() {
               </span>
 
               <h1
-                className={`text-5xl md:text-7xl font-extrabold mt-5 leading-tight transition-all duration-700 delay-300 ${
+                className={`text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold mt-5 leading-tight transition-all duration-700 delay-300 ${
                   i === active ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
                 }`}
               >
@@ -113,13 +105,13 @@ function Hero() {
                 }`}
               >
                 <a
-                  href={slide.ctaHref}
+                  href="/services"
                   className="bg-[#F2994A] text-[#00293d] px-8 py-4 rounded-lg font-bold uppercase hover:bg-[#f2a968] transition-colors"
                 >
-                  {slide.ctaLabel}
+                  Explore Services
                 </a>
                 <a
-                  href="#work"
+                  href="/projects"
                   className="border border-white/40 px-8 py-4 rounded-lg uppercase hover:bg-white/10 transition-colors"
                 >
                   View Our Work
