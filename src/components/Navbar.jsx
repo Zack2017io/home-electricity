@@ -16,7 +16,7 @@ function Navbar() {
   const closeMenu = () => setIsMenuOpen(false);
 
   return (
-    <nav className="fixed top-0 z-50 h-18 w-full border-b bg-white/90 shadow-sm backdrop-blur-md">
+    <nav className="fixed top-0 z-50 h-18 w-full border-b border-[#0C4059]/10 bg-white shadow-sm">
       <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-8">
         <NavLink
           to="/"
