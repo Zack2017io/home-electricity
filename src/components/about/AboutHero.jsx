@@ -2,9 +2,23 @@ function AboutHero() {
   return (
     <section className="relative flex h-[60vh] items-center overflow-hidden bg-linear-to-br from-[#00293d] to-[#0c4059]">
       {/* Background Decorative Elements */}
-      <div className="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-[#F2994A]/10 blur-3xl" />
-
-      <div className="absolute -bottom-32 right-0 h-96 w-96 rounded-full bg-[#F2994A]/10 blur-3xl" />
+      <div
+        className="pointer-events-none absolute inset-0"
+        style={{
+          background: `
+            radial-gradient(
+              circle at 0% 0%,
+              rgba(242, 153, 74, 0.10),
+              transparent 35%
+            ),
+            radial-gradient(
+              circle at 100% 100%,
+              rgba(242, 153, 74, 0.10),
+              transparent 35%
+            )
+          `,
+        }}
+      />
 
       {/* Hero Content */}
       <div className="relative z-10 mx-auto w-full max-w-7xl px-8 text-white">

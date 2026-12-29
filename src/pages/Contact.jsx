@@ -84,10 +84,23 @@ export default function Contact() {
           HERO SECTION
       ========================================================= */}
       <section className="relative overflow-hidden bg-[#062C3A]">
-        <div className="absolute inset-0 opacity-10">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-[#F4B942] blur-3xl" />
-          <div className="absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-[#0EA5A8] blur-3xl" />
-        </div>
+        <div
+          className="pointer-events-none absolute inset-0"
+          style={{
+            background: `
+              radial-gradient(
+                circle at 100% 0%,
+                rgba(244, 185, 66, 0.10),
+                transparent 35%
+              ),
+              radial-gradient(
+                circle at 0% 100%,
+                rgba(14, 165, 168, 0.10),
+                transparent 35%
+              )
+            `,
+          }}
+        />
 
         <div className="relative mx-auto max-w-7xl px-6 py-24 lg:px-8 lg:py-32">
           <div className="max-w-3xl">

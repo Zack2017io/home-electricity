@@ -29,10 +29,24 @@ function ServicesHero() {
 
       </div>
 
-      {/* Decorative Elements */}
-      <div className="pointer-events-none absolute right-10 top-20 z-10 h-72 w-72 rounded-full bg-[#F2994A]/10 blur-3xl" />
-
-      <div className="pointer-events-none absolute -left-20 bottom-0 z-10 h-80 w-80 rounded-full bg-[#00B4D8]/10 blur-3xl" />
+      {/* Decorative Background Gradients */}
+      <div
+        className="pointer-events-none absolute inset-0 z-10"
+        style={{
+          background: `
+            radial-gradient(
+              circle at 90% 20%,
+              rgba(242, 153, 74, 0.10),
+              transparent 35%
+            ),
+            radial-gradient(
+              circle at 10% 90%,
+              rgba(0, 180, 216, 0.10),
+              transparent 35%
+            )
+          `,
+        }}
+      />
 
       {/* Content */}
       <div className="relative z-20 mx-auto w-full max-w-7xl px-6 py-24 lg:px-8">
