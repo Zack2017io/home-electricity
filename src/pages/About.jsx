@@ -11,7 +11,7 @@ import OurClients from "../components/about/OurClients";
 
 function About() {
   return (
-    <main className="pt-18">
+    <main className="md:pt-18">
       <AboutHero />
       <CompanyOverview />
       <WhyChooseUsSection />

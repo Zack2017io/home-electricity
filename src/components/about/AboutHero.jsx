@@ -1,6 +1,6 @@
 function AboutHero() {
   return (
-    <section className="relative flex h-[60vh] items-center overflow-hidden bg-linear-to-br from-[#00293d] to-[#0c4059]">
+    <section className="relative flex min-h-[60vh] items-center overflow-hidden bg-linear-to-br from-[#00293d] to-[#0c4059] pt-24 md:h-[60vh] md:min-h-0 md:pt-0">
       {/* Background Decorative Elements */}
       <div
         className="pointer-events-none absolute inset-0"

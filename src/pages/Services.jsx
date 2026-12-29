@@ -3,7 +3,7 @@ import ServicesGrid from "../components/ServicesGrid";
 
 function Services() {
   return (
-    <main className="pt-18">
+    <main>
       <ServicesHero />
       <ServicesGrid />
     </main>

@@ -79,7 +79,7 @@ export default function Contact() {
   };
 
   return (
-    <main className="min-h-screen bg-[#F9F6F0] pt-18 text-[#1c1c18]">
+    <main className="min-h-screen bg-[#F9F6F0] text-[#1c1c18]">
       {/* =========================================================
           HERO SECTION
       ========================================================= */}
