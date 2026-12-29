@@ -79,7 +79,7 @@ export default function Contact() {
   };
 
   return (
-    <main className="min-h-screen bg-(--background) text-(--foreground)">
+    <main className="min-h-screen bg-[#F9F6F0] pt-18 text-[#1c1c18]">
       {/* =========================================================
           HERO SECTION
       ========================================================= */}
@@ -139,7 +139,7 @@ export default function Contact() {
             const Icon = item.icon;
 
             const content = (
-              <div className="flex h-full items-start gap-4 rounded-2xl border border-(--border-subtle) bg-(--surface-solid) p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+              <div className="flex h-full items-start gap-4 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#062C3A] text-[#F4B942]">
                   <Icon size={22} />
                 </div>
@@ -149,7 +149,7 @@ export default function Contact() {
                     {item.title}
                   </p>
 
-                  <p className="mt-1 font-semibold text-(--foreground)">
+                  <p className="mt-1 font-semibold text-[#1c1c18]">
                     {item.value}
                   </p>
                 </div>
@@ -183,7 +183,7 @@ export default function Contact() {
         id="contact-form"
         className="mx-auto max-w-7xl px-6 pb-20 lg:px-8"
       >
-        <div className="grid overflow-hidden rounded-3xl border border-(--border-subtle) bg-(--surface-solid) shadow-xl lg:grid-cols-2">
+        <div className="grid overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-xl lg:grid-cols-2">
           {/* LEFT SIDE */}
           <div className="bg-[#062C3A] p-8 text-white sm:p-12">
             <div className="max-w-xl">

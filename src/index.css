@@ -1,20 +1,5 @@
 @import "tailwindcss";
 
-:root {
-  --background: #f9f6f0;
-  --foreground: #1c1c18;
-  --surface-solid: #ffffff;
-  --border-subtle: #e5e2dc;
-}
-
-@layer base {
-  *,
-  ::before,
-  ::after {
-    border-color: var(--border-subtle);
-  }
-}
-
 .hero-gradient {
   background: linear-gradient(
     135deg,
